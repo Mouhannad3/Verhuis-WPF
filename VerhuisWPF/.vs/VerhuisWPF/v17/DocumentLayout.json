@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\windowverhuis.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\windowverhuis.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuisbldl\\managers\\gemeentebeheerder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|solutionrelative:verhuisbldl\\managers\\gemeentebeheerder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuisbldl\\domein\\gemeente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|solutionrelative:verhuisbldl\\domein\\gemeente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuisbldl\\repo\\verhuisrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|solutionrelative:verhuisbldl\\repo\\verhuisrepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuisbldl\\interfaces\\iverhuisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|solutionrelative:verhuisbldl\\interfaces\\iverhuisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuisbldl\\domein\\bewoner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065CBE83-07D2-4AF1-B667-1A54D6511E3E}|VerhuisBLDL\\VerhuisBLDL.csproj|solutionrelative:verhuisbldl\\domein\\bewoner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\models\\gemeenteui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\models\\gemeenteui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\models\\bewonerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\models\\bewonerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\mappers\\bewoonermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\mappers\\bewoonermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\mappers\\gemeentemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\mappers\\gemeentemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|c:\\users\\mohan\\desktop\\graduuatsopleiding2\\2de semester\\gevoerderd1\\verhuiswpf\\verhuiswpf_ui\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}|VerhuisWPF_UI\\VerhuisWPF_UI.csproj|solutionrelative:verhuiswpf_ui\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WindowVerhuis.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\WindowVerhuis.xaml.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\WindowVerhuis.xaml.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\WindowVerhuis.xaml.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\WindowVerhuis.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:50:38.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GemeenteUI.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Models\\GemeenteUI.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\Models\\GemeenteUI.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Models\\GemeenteUI.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\Models\\GemeenteUI.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:45:16.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BewonerUI.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Models\\BewonerUI.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\Models\\BewonerUI.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Models\\BewonerUI.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\Models\\BewonerUI.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:44:34.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GemeenteMapper.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Mappers\\GemeenteMapper.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\Mappers\\GemeenteMapper.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Mappers\\GemeenteMapper.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\Mappers\\GemeenteMapper.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:44:10.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BewoonerMapper.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Mappers\\BewoonerMapper.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\Mappers\\BewoonerMapper.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\Mappers\\BewoonerMapper.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\Mappers\\BewoonerMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:43:12.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bewoner.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Domein\\Bewoner.cs",
+              "RelativeDocumentMoniker": "VerhuisBLDL\\Domein\\Bewoner.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Domein\\Bewoner.cs",
+              "RelativeToolTip": "VerhuisBLDL\\Domein\\Bewoner.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:36:38.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\AssemblyInfo.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:29:15.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IVerhuisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Interfaces\\IVerhuisRepository.cs",
+              "RelativeDocumentMoniker": "VerhuisBLDL\\Interfaces\\IVerhuisRepository.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Interfaces\\IVerhuisRepository.cs",
+              "RelativeToolTip": "VerhuisBLDL\\Interfaces\\IVerhuisRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:25:46.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "VerhuisWPF_UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:08:04.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GemeenteBeheerder.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Managers\\GemeenteBeheerder.cs",
+              "RelativeDocumentMoniker": "VerhuisBLDL\\Managers\\GemeenteBeheerder.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Managers\\GemeenteBeheerder.cs",
+              "RelativeToolTip": "VerhuisBLDL\\Managers\\GemeenteBeheerder.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:07:23.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Gemeente.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Domein\\Gemeente.cs",
+              "RelativeDocumentMoniker": "VerhuisBLDL\\Domein\\Gemeente.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Domein\\Gemeente.cs",
+              "RelativeToolTip": "VerhuisBLDL\\Domein\\Gemeente.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:07:12.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "VerhuisWPF_UI\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisWPF_UI\\MainWindow.xaml",
+              "RelativeToolTip": "VerhuisWPF_UI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-06T14:05:18.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VerhuisRepositoryMemory.cs",
+              "DocumentMoniker": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Repo\\VerhuisRepositoryMemory.cs",
+              "RelativeDocumentMoniker": "VerhuisBLDL\\Repo\\VerhuisRepositoryMemory.cs",
+              "ToolTip": "C:\\Users\\mohan\\Desktop\\Graduuatsopleiding2\\2de semester\\Gevoerderd1\\VerhuisWPF\\VerhuisBLDL\\Repo\\VerhuisRepositoryMemory.cs",
+              "RelativeToolTip": "VerhuisBLDL\\Repo\\VerhuisRepositoryMemory.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T13:56:40.914Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 152,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

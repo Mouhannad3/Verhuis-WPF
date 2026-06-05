@@ -1,0 +1,11 @@
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\bin\Debug\net9.0\VerhuisBLDL.deps.json
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\bin\Debug\net9.0\VerhuisBLDL.dll
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\bin\Debug\net9.0\VerhuisBLDL.pdb
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.AssemblyInfoInputs.cache
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.AssemblyInfo.cs
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.csproj.CoreCompileInputs.cache
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.dll
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\refint\VerhuisBLDL.dll
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\VerhuisBLDL.pdb
+C:\Users\mohan\Desktop\Graduuatsopleiding2\2de semester\Softwareontwerp2\VerhuisWPF\VerhuisBLDL\obj\Debug\net9.0\ref\VerhuisBLDL.dll

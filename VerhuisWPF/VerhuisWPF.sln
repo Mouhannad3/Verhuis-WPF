@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VerhuisBLDL", "VerhuisBLDL\VerhuisBLDL.csproj", "{065CBE83-07D2-4AF1-B667-1A54D6511E3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VerhuisWPF_UI", "VerhuisWPF_UI\VerhuisWPF_UI.csproj", "{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{065CBE83-07D2-4AF1-B667-1A54D6511E3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{065CBE83-07D2-4AF1-B667-1A54D6511E3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{065CBE83-07D2-4AF1-B667-1A54D6511E3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{065CBE83-07D2-4AF1-B667-1A54D6511E3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F1A46B9-BB0D-4997-8B12-C1B41E2EE59F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D04635EC-15FA-4A55-AE01-9AFF53AE2603}
+	EndGlobalSection
+EndGlobal
